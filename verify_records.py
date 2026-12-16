@@ -1,6 +1,7 @@
 """Verify the packaged results, independently of external source trees and trace downloads."""
 import csv,gzip,hashlib,json,math,collections,statistics,sys
 from fractions import Fraction
+import subprocess
 from pathlib import Path
 root=Path(__file__).resolve().parent
 p=root/'records'
@@ -10,6 +11,8 @@ def rows(f):
     with (p/f).open(encoding='utf-8-sig',newline='') as stream:return list(csv.DictReader(stream))
 def main():
     assert __debug__, 'Please enable Python assertions'
+    if not (root/'SHA256.json').is_file():
+        raise SystemExit('Extract SOJD_Reproducibility.zip and run this command in its SOJD directory.')
     manifest=read(root/'SHA256.json')
     for k,h in manifest.items():
         assert hashlib.sha256((root/k).read_bytes()).hexdigest()==h,k
@@ -75,4 +78,9 @@ def main():
             vals=sorted(t[col] for t in events if t[col]!=None)
             assert math.isclose(vals[math.ceil(.95*len(vals))-1],float(j['p95_'+col+'_s']))
     print('E6: verified 18 official-engine replays including the supplementary arm')
+    for args in (['paired_arrivals.py', '--verify', 'records/paired'],
+                 ['background_replay.py'],
+                 ['E6/natural_results.py', '--verify', 'records/E6/natural']):
+        sys.stdout.flush()
+        subprocess.run([sys.executable, '-B', *args], cwd=root, check=True)
 if __name__=='__main__':main()
