@@ -1,0 +1,183 @@
+{
+  "synthetic": true,
+  "source": "Artificial sequence, Python SegmentedReplay, 30B Abilene SOJD at 120 Mb/s",
+  "replay_sha256": "2fdf23a46c68287ab8fd079441fe3762feb605d70d95a9e2b7de63e0b75f9563",
+  "runs": {
+    "1": {
+      "requests": [
+        {
+          "arrival_ns": 0,
+          "prompt_tokens": 1,
+          "output_tokens": 1,
+          "admitted_ns": 0,
+          "first_output_ns": 15332851,
+          "last_output_ns": 15332851
+        }
+      ]
+    },
+    "20": {
+      "requests": [
+        {
+          "arrival_ns": 0,
+          "prompt_tokens": 1,
+          "output_tokens": 1,
+          "admitted_ns": 0,
+          "first_output_ns": 15332851,
+          "last_output_ns": 15332851
+        },
+        {
+          "arrival_ns": 1000000,
+          "prompt_tokens": 131,
+          "output_tokens": 2,
+          "admitted_ns": 1000000,
+          "first_output_ns": 784828748,
+          "last_output_ns": 1075547128
+        },
+        {
+          "arrival_ns": 2000000,
+          "prompt_tokens": 256,
+          "output_tokens": 3,
+          "admitted_ns": 2000000,
+          "first_output_ns": 829630037,
+          "last_output_ns": 1496257166
+        },
+        {
+          "arrival_ns": 3000000,
+          "prompt_tokens": 13,
+          "output_tokens": 4,
+          "admitted_ns": 3000000,
+          "first_output_ns": 368674584,
+          "last_output_ns": 1468657166
+        },
+        {
+          "arrival_ns": 4000000,
+          "prompt_tokens": 127,
+          "output_tokens": 1,
+          "admitted_ns": 4000000,
+          "first_output_ns": 415283068,
+          "last_output_ns": 415283068
+        },
+        {
+          "arrival_ns": 5000000,
+          "prompt_tokens": 192,
+          "output_tokens": 2,
+          "admitted_ns": 5000000,
+          "first_output_ns": 898841069,
+          "last_output_ns": 1366182340
+        },
+        {
+          "arrival_ns": 6000000,
+          "prompt_tokens": 64,
+          "output_tokens": 3,
+          "admitted_ns": 6000000,
+          "first_output_ns": 473617323,
+          "last_output_ns": 1191704990
+        },
+        {
+          "arrival_ns": 7000000,
+          "prompt_tokens": 128,
+          "output_tokens": 4,
+          "admitted_ns": 7000000,
+          "first_output_ns": 529497017,
+          "last_output_ns": 1766598076
+        },
+        {
+          "arrival_ns": 8000000,
+          "prompt_tokens": 1,
+          "output_tokens": 1,
+          "admitted_ns": 8000000,
+          "first_output_ns": 529689017,
+          "last_output_ns": 529689017
+        },
+        {
+          "arrival_ns": 9000000,
+          "prompt_tokens": 131,
+          "output_tokens": 2,
+          "admitted_ns": 9000000,
+          "first_output_ns": 899417069,
+          "last_output_ns": 1366182340
+        },
+        {
+          "arrival_ns": 10000000,
+          "prompt_tokens": 256,
+          "output_tokens": 3,
+          "admitted_ns": 10000000,
+          "first_output_ns": 936155770,
+          "last_output_ns": 1793598076
+        },
+        {
+          "arrival_ns": 11000000,
+          "prompt_tokens": 13,
+          "output_tokens": 4,
+          "admitted_ns": 11000000,
+          "first_output_ns": 623238315,
+          "last_output_ns": 1766598076
+        },
+        {
+          "arrival_ns": 12000000,
+          "prompt_tokens": 127,
+          "output_tokens": 1,
+          "admitted_ns": 12000000,
+          "first_output_ns": 669846799,
+          "last_output_ns": 669846799
+        },
+        {
+          "arrival_ns": 13000000,
+          "prompt_tokens": 192,
+          "output_tokens": 2,
+          "admitted_ns": 13000000,
+          "first_output_ns": 948443770,
+          "last_output_ns": 1366182340
+        },
+        {
+          "arrival_ns": 14000000,
+          "prompt_tokens": 64,
+          "output_tokens": 3,
+          "admitted_ns": 14000000,
+          "first_output_ns": 728181054,
+          "last_output_ns": 1496257166
+        },
+        {
+          "arrival_ns": 15000000,
+          "prompt_tokens": 128,
+          "output_tokens": 4,
+          "admitted_ns": 15000000,
+          "first_output_ns": 784060748,
+          "last_output_ns": 1766598076
+        },
+        {
+          "arrival_ns": 16000000,
+          "prompt_tokens": 1,
+          "output_tokens": 1,
+          "admitted_ns": 16000000,
+          "first_output_ns": 784252748,
+          "last_output_ns": 784252748
+        },
+        {
+          "arrival_ns": 17000000,
+          "prompt_tokens": 131,
+          "output_tokens": 2,
+          "admitted_ns": 1075547128,
+          "first_output_ns": 1558956958,
+          "last_output_ns": 1903717445
+        },
+        {
+          "arrival_ns": 18000000,
+          "prompt_tokens": 256,
+          "output_tokens": 3,
+          "admitted_ns": 1191704990,
+          "first_output_ns": 1873794413,
+          "last_output_ns": 2455231173
+        },
+        {
+          "arrival_ns": 19000000,
+          "prompt_tokens": 13,
+          "output_tokens": 4,
+          "admitted_ns": 1468657166,
+          "first_output_ns": 1561452958,
+          "last_output_ns": 2631447687
+        }
+      ]
+    }
+  }
+}

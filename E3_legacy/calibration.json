@@ -1,0 +1,74 @@
+{
+  "sources": {
+    "RUNTIME_PROFILES.json": "edad1aa2b35e0975034a94a9ccf2d3c534fbde1362d4b53088ae9f18cfdeabdf",
+    "AzureLLMInferenceTrace_code.csv": "54e9a6d2a4bd06ba1e060304b900abbc74cbea53de96506e60fe5bb4f2277fb6",
+    "AzureLLMInferenceTrace_conv.csv": "2f1e5b666d4e3055fdbba98598ce2ec307767b9064e03e2fa46676dbcc7d0bf8"
+  },
+  "helix_commit": "8639497a4aaf1eb3b7594614cb0bbd376c1342b3",
+  "profiles": {
+    "30b_code": {
+      "count": 4503,
+      "original_count": 8819,
+      "activation": 2978781,
+      "feedback": 111390,
+      "activation_bytes": 13314,
+      "feedback_bytes": 2,
+      "prompt_ns": {
+        "l4": 71132648000,
+        "t4": 119969628000
+      },
+      "decode_batch4_ns": {
+        "l4": 4700000,
+        "t4": 4900000
+      }
+    },
+    "70b_code": {
+      "count": 4503,
+      "original_count": 8819,
+      "activation": 2978781,
+      "feedback": 111390,
+      "activation_bytes": 16386,
+      "feedback_bytes": 2,
+      "prompt_ns": {
+        "l4": 109413972000,
+        "t4": 176682696000
+      },
+      "decode_batch4_ns": {
+        "l4": 6900000,
+        "t4": 7200000
+      }
+    },
+    "30b_conversation": {
+      "count": 14011,
+      "original_count": 19366,
+      "activation": 12125128,
+      "feedback": 2883938,
+      "activation_bytes": 13314,
+      "feedback_bytes": 2,
+      "prompt_ns": {
+        "l4": 230983632000,
+        "t4": 388239996000
+      },
+      "decode_batch4_ns": {
+        "l4": 4700000,
+        "t4": 4900000
+      }
+    },
+    "70b_conversation": {
+      "count": 14011,
+      "original_count": 19366,
+      "activation": 12125128,
+      "feedback": 2883938,
+      "activation_bytes": 16386,
+      "feedback_bytes": 2,
+      "prompt_ns": {
+        "l4": 359900108000,
+        "t4": 562640664000
+      },
+      "decode_batch4_ns": {
+        "l4": 6900000,
+        "t4": 7200000
+      }
+    }
+  }
+}

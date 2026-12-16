@@ -1,0 +1,167 @@
+{
+  "1": [
+    {
+      "activation": 12125128,
+      "feedback": 2883938,
+      "count": 14011
+    }
+  ],
+  "2": [
+    {
+      "activation": 2926799,
+      "feedback": 742725,
+      "count": 7005
+    },
+    {
+      "activation": 9198329,
+      "feedback": 2141213,
+      "count": 7006
+    }
+  ],
+  "4": [
+    {
+      "activation": 1186180,
+      "feedback": 404642,
+      "count": 3502
+    },
+    {
+      "activation": 1740619,
+      "feedback": 338083,
+      "count": 3503
+    },
+    {
+      "activation": 3995179,
+      "feedback": 873249,
+      "count": 3503
+    },
+    {
+      "activation": 5203150,
+      "feedback": 1267964,
+      "count": 3503
+    }
+  ],
+  "8": [
+    {
+      "activation": 463530,
+      "feedback": 168923,
+      "count": 1751
+    },
+    {
+      "activation": 722650,
+      "feedback": 235719,
+      "count": 1751
+    },
+    {
+      "activation": 843417,
+      "feedback": 155538,
+      "count": 1752
+    },
+    {
+      "activation": 897202,
+      "feedback": 182545,
+      "count": 1751
+    },
+    {
+      "activation": 1537048,
+      "feedback": 224255,
+      "count": 1751
+    },
+    {
+      "activation": 2458131,
+      "feedback": 648994,
+      "count": 1752
+    },
+    {
+      "activation": 2559877,
+      "feedback": 628338,
+      "count": 1751
+    },
+    {
+      "activation": 2643273,
+      "feedback": 639626,
+      "count": 1752
+    }
+  ],
+  "16": [
+    {
+      "activation": 180056,
+      "feedback": 74979,
+      "count": 875
+    },
+    {
+      "activation": 283474,
+      "feedback": 93944,
+      "count": 876
+    },
+    {
+      "activation": 338223,
+      "feedback": 155118,
+      "count": 876
+    },
+    {
+      "activation": 384427,
+      "feedback": 80601,
+      "count": 875
+    },
+    {
+      "activation": 414077,
+      "feedback": 74733,
+      "count": 876
+    },
+    {
+      "activation": 429340,
+      "feedback": 80805,
+      "count": 876
+    },
+    {
+      "activation": 440487,
+      "feedback": 86556,
+      "count": 875
+    },
+    {
+      "activation": 456715,
+      "feedback": 95989,
+      "count": 876
+    },
+    {
+      "activation": 549375,
+      "feedback": 108615,
+      "count": 876
+    },
+    {
+      "activation": 987673,
+      "feedback": 115640,
+      "count": 875
+    },
+    {
+      "activation": 1210408,
+      "feedback": 314947,
+      "count": 876
+    },
+    {
+      "activation": 1247723,
+      "feedback": 334047,
+      "count": 876
+    },
+    {
+      "activation": 1269338,
+      "feedback": 319458,
+      "count": 875
+    },
+    {
+      "activation": 1290539,
+      "feedback": 308880,
+      "count": 876
+    },
+    {
+      "activation": 1310667,
+      "feedback": 319871,
+      "count": 876
+    },
+    {
+      "activation": 1332606,
+      "feedback": 319755,
+      "count": 876
+    }
+  ]
+}

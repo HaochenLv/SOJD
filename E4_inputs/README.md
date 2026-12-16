@@ -1,0 +1,9 @@
+# E4 · 30B planning fixture
+
+`prepare.load(hot=200, quiet=300, bg=120)` returns `spec`, `plans` (keys `capacity`, `sojd`), `profile`, `hot`, `quiet`, `rpm` and `delay_ns` for the 30B Code profile. Each call solves both planning problems and checks physical feasibility, admissible routes, and capacity equality. The default case additionally requires exact equality to both archived objectives and the full placement and routing witnesses, including the mapping of individual request groups. The module-level `RPM` holds the exact fraction 11257500000/101007949 requests/minute.
+
+Inputs are decimal Mb/s. Capacities apply only to the forward access edges pop-E→E and F→E. The first carries the specified predicted background. The second carries zero background. Both reverse edges retain the original capacities. Decimal values round to the nearest bit/s with ties to even. The archived physical specification and extracted per-link propagation times are available for the event engine. Set simulation background rates independently from the planner's prediction for uncertainty tests.
+
+`bg60.json` contains the frozen `abilene__bg60` input and both original witnesses from the dual-ingress study, 2023 Code aggregate calibration, source hashes and the Helix 30B profile. Prefill knots retain the original bracket through 1,750 tokens, covering the 1,536-token context bound. The payload includes no raw request traces. No source files outside the revision package are required. The implementation uses the sibling `src` and `archived` directories.
+
+Running `python -B prepare.py` tests the default case, a fractional input (123.75, 76.125, 42.123456), and the zero-background case (200, 300, 0). The default case reproduces estimated capacity 222.903249 requests/minute and peak loads of 76.36% and 60.00%. These are planning checks only.
